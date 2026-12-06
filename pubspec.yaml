@@ -23,7 +23,6 @@ screenshots:
     path: doc/images/hero.png
 
 platforms:
-  android:
   ios:
 
 environment:
