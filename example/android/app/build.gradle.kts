@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "dev.liquidum.liquidum_example"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 35
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
